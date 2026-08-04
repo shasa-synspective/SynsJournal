@@ -5,13 +5,18 @@ Internal newsletter article posting workflow, powered by the `synsjournal-articl
 ## Purpose
 
 Simplifies SynsJournal (Synspective's internal portal) article submissions by automating:
+- Login & navigation guidance
+- Language selection (Japanese or English)
 - Title/theme intake
 - Category selection
-- Content structuring
-- Markdown draft generation
-- Image & reference linking
+- Content structuring & article length targeting
+- Markdown draft generation with revision loop
+- Image, reference & gallery linking
 - Live form entry & drafting
 - Multi-language (machine-translated) publication
+- Save & await approval
+
+All agent prompts to the user are provided in both Japanese and English.
 
 ## Quick Start
 
@@ -19,13 +24,17 @@ Simplifies SynsJournal (Synspective's internal portal) article submissions by au
 
 Invoke `/synsjournal-article-poster` or use the Agents panel to start the workflow.
 
-The agent walks through 6 steps:
+The agent walks through the following steps:
+0. **Login & Navigation** — Log in to SynsPortal, open My Page, click "Create Article" (「記事を作成」)
+0.5. **Language selection** — Japanese or English?
 1. **Title / theme** — What's the article about?
-2. **Category + bullets** — Which category fits? What points to cover?
+2. **Category + bullets + length** — Which category fits? What points to cover? Target length (default 500 characters for Japanese)?
 3. **Draft** — Generates a polished Markdown draft saved locally
-4. **Images & references** — Where to add visuals/links?
-5. **Live form entry** — Fills out https://info.synspective.com/media/works/v2/articles/new
-6. **Multi-language** (optional) — Create a machine-translated companion article
+4. **Review & Revision** — Confirm the draft is good, or request edits (repeats until satisfied)
+5. **Images, references & gallery** — Where to add visuals/links/galleries?
+6. **Live form entry** — Fills out the article creation page (category, title, summary, body blocks, images, links, gallery)
+7. **Multi-language** — Automatically creates a machine-translated counterpart (JP↔EN)
+8. **Save & Complete** — Saved as draft, awaiting approval
 
 ### Hard rules
 
